@@ -69,7 +69,7 @@
 
   <div id="quiz">
     <div class="question" id="question"></div>
-    <input type="number" id="answer" placeholder="Svar" />
+    <input type="number" id="answer" placeholder="Svar" autofocus />
     <button onclick="checkAnswer()">Svar</button>
     <div class="message" id="message"></div>
   </div>
@@ -114,6 +114,7 @@
     questionEl.textContent = questions[index].text;
     answerEl.value = "";
     messageEl.textContent = "";
+    answerEl.focus();
   }
 
   showQuestion();
@@ -123,6 +124,7 @@
       startSnake();
     } else {
       messageEl.textContent = "Prøv igjen 🙂";
+      answerEl.focus();
     }
   }
 
